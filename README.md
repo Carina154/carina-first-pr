@@ -8,3 +8,9 @@ Dieses Repository dient als Sandbox, um zu üben:
 - Änderungen in einem Branch vorzunehmen
 - einen Pull Request zu öffnen
 - den Review- und Merge-Prozess zu durchlaufen
+
+## Nächste Schritte
+
+- [ ] Weitere Übungs-PRs erstellen
+- [ ] Mit Branches und Merges experimentieren
+- [ ] Code-Review-Kommentare ausprobieren
